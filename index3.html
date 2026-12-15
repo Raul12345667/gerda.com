@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerda</title>
+</head>
+
+<body>
+
+
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: white;
+        }
+
+        .navbar {
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+        }
+
+
+        .navbar nav-item {
+            display: flex;
+            gap: 250px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: black;
+            margin: 0;
+        }
+
+        .logo {
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        button {
+            background: orange;
+            border: none;
+            padding: 15px 30px;
+        }
+
+        .hero {
+            height: 520px;
+            background-image: url("cow.png");
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .hero h1 {
+            background: orange;
+        }
+
+        .hero p {
+            font-size: 30px;
+        }
+
+        .about {
+            width: 85%;
+            margin: 50px;
+            padding: 50px;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            background: white;
+            border-radius: 20px;
+        }
+
+        .about-img img {
+            width: 260px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+
+        .about-text h2 {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            color: gray;
+            line-height: 1.7;
+        }
+
+        .products {
+            width: 85%;
+            margin: 70px;
+            text-align: center;
+        }
+
+        .recipes h2 {
+            font-size: 28px;
+        }
+
+        .product-box {
+            display: flex;
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .product {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 25px;
+            background: #e7e7e7;
+            border-radius: 15px;
+            text-align: left;
+        }
+
+        .product h3 {
+            color: #d18b35;
+        }
+
+        .product span {
+            color: #d18b35;
+        }
+
+        .product img {
+            width: 130px;
+            height: 130px;
+
+        }
+
+        .recipe h3 {
+            color: #d18b35;
+            font-size: 17px;
+        }
+
+        .recipes {
+            width: 85%;
+            margin: 80px auto;
+            text-align: center;
+        }
+
+        .recipe-box {
+            display: flex;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .recipe {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            text-align: left;
+        }
+
+        .recipe img {
+            width: 160px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .all-recipes {
+            background: orange;
+            border: none;
+            padding: 12px 25px;
+        }
+
+        .all-recipes {
+            margin-top: 50px;
+        }
+
+        .contact {
+            background: #fff;
+            padding: 60px 5%;
+            text-align: center;
+        }
+
+        .contact-title {
+            background: orange;
+            border: none;
+            padding: 20px 35px;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 45px;
+        }
+
+        .contact-box {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .contact-item h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .contact-item p {
+            font-size: 16px;
+            line-height: 1.7; 
+        }
+    </style>
+    </head>
+
+    <body>
+
+        <div class="navbar">
+            <div class="nav-item">
+                <a href="#">Haqqımızda</a>
+                <a href="#">Məhsullar</a>
+                <a href="#">Əlaqə</a>
+            </div>
+
+            <div class="logo">Gerda</div>
+
+            <button>Reseptlər</button>
+
+        </div>
+
+        <div class="hero">
+
+            <h1>ALMANİYADAN</h1>
+
+            <p>QAYMAQ KİMİ KƏRƏ YAĞI!</p>
+
+        </div>
+
+        <section class="about">
+            <div class="about-img">
+                <img src="Mask Group.png" alt="Gerda istehsalı">
+            </div>
+
+            <div class="about-text">
+                <h2>Lorem Ipsum is simply <br> dummy text </h2>
+                <p>
+                    Alman məhsulu dedikdə ilk ağla gələn məfhum keyfiyyətdir. Avtomobilindən tutmuş, məişət əşyalarına,
+                    farmakoloji məhsullara, məktəb ləvazimatlarına, həmçinin qidaya qədər, hər bir alman məhsulu bütün
+                    dünyada yüksək keyfiyyətli olması ilə tanınır və fərqlənir. Bəs almanlar bunu necə bacarır? <br>
+                    <br>
+
+                    Almanlar dünyada ən dəqiq və intizamlı xalqlardan biridir. Bu da onların gördükləri işin,
+                    hazırladıqları məhsulun keyfiyyətli olmasına gətirib çıxarır. Həmçinin almanların yemək vərdişləri
+                    də onları fərqləndirir. Onlar səhər yeməyinə çox önəm verirlər. Səhərlərini əsasən kərə yağı və
+                    çörəklə, yəni
+                </p>
+            </div>
+        </section>
+        <section class="products">
+
+            <h2>Məhsullarımız</h2>
+            <p>Lorem Ipsum is simply dummy text of the printing and</p>
+
+            <div class="product-box">
+
+                <div class="product">
+                    <img src="yag1.png" alt="200q">
+                    <div>
+                        <h3>Gerda 200q</h3>
+                        <p>Lorem Ipsum is simply dummy text of the printing and</p>
+                        <p>Yağlılıq: <span>82%</span></p>
+                        <p>Saxlama: <span>-12C 12ay</span></p>
+                        <p>Distributor: <span>WPM</span></p>
+                    </div>
+                </div>
+
+                <div class="product">
+                    <img src="yag2.png" alt="Gerda 2.5 kq">
+                    <div>
+                        <h3>Gerda 2.5kg</h3>
+                        <p>Lorem Ipsum is simply dummy text of the printing and</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section class="recipes">
+
+            <h2>Dadlı reseptlər</h2>
+            <p>Lorem Ipsum is simply dummy text of the printing and</p>
+
+            <div class="recipe-box">
+
+                <div class="recipe">
+                    <img src="Mask Group3.png" alt="Monastrsoyğu toyuq">
+                    <div>
+                        <h3>Monastrsoyğu toyuq</h3>
+                        <p>Lorem Ipsum is simply dummy text of the printing and</p>
+                        <p>10-15 dəqiqə</p>
+                        <button>Ətraflı</button>
+                    </div>
+                </div>
+
+                <div class="recipe">
+                    <img src="Mask Group-2.png" alt="Sobada qızardılmış makaron">
+                    <div>
+                        <h3>Sobada qızardılmış makaron</h3>
+                        <p>Lorem Ipsum is simply dummy text of the printing and</p>
+                        <p>20-25 dəqiqə</p>
+                        <button>Ətraflı</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="all-recipes">Bütün reseptlər</button>
+
+        </section>
+        <section class="contact">
+
+            <button class="contact-title">Bizimlə əlaqə</button>
+
+            <div class="contact-box">
+
+                <div class="contact-item">
+                    <h3>Ünvan</h3>
+                    <p>
+                        Bakı şəhəri. Nərimanov rayonu<br>
+                        Nəcəf Nərimanov küç. 5C
+                    </p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Telefon</h3>
+                    <p>
+                        +99412 000 00 00<br>
+                        +99450 000 00 00
+                    </p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Elektron poçt</h3>
+                    <p>sales@gerdabutter.az</p>
+                </div>
+
+            </div>
+
+        </section>
+    </body>
+
+</html>
